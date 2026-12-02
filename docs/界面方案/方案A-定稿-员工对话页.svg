@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<defs><style>
+.f{font-family:'Microsoft YaHei','PingFang SC',Arial,sans-serif}
+.t{fill:#152238}.m{fill:#758198}.p{fill:#315efb}
+.card{fill:#fff;stroke:#e6eaf0}
+.dv{stroke:#eef1f6}
+</style></defs>
+
+<rect width="1440" height="900" fill="#f5f7fb"/>
+
+<!-- ============ 顶部导航 ============ -->
+<rect width="1440" height="64" fill="#fff"/><path d="M0 64H1440" class="dv"/>
+<rect x="24" y="15" width="34" height="34" rx="10" fill="#315efb"/>
+<path d="M33 32h16M41 24v16" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="70" y="40" class="f t" font-size="17" font-weight="700">DeskMate</text>
+<text x="166" y="40" class="f m" font-size="11">企业 IT 服务台</text>
+<rect x="248" y="16" width="76" height="32" rx="8" fill="#eef2ff"/>
+<text x="286" y="37" class="f p" font-size="13" font-weight="700" text-anchor="middle">对话</text>
+<text x="344" y="37" class="f m" font-size="13">工单</text>
+<text x="392" y="37" class="f m" font-size="13">知识库</text>
+<text x="452" y="37" class="f m" font-size="13">系统状态</text>
+<text x="526" y="37" class="f m" font-size="13">运行记录</text>
+<text x="1108" y="37" class="f m" font-size="12">帮助中心</text>
+<circle cx="1264" cy="32" r="16" fill="#e9efff"/>
+<text x="1258" y="37" class="f p" font-size="12" font-weight="700" text-anchor="middle">林</text>
+<text x="1290" y="37" class="f t" font-size="13">林同学</text>
+<rect x="1346" y="21" width="52" height="22" rx="11" fill="#f1f4f9"/>
+<text x="1372" y="36" class="f m" font-size="10" text-anchor="middle">员工</text>
+
+<!-- ============ 左侧 会话列表 ============ -->
+<rect x="24" y="84" width="248" height="796" rx="14" class="card"/>
+<rect x="40" y="100" width="216" height="38" rx="9" fill="#315efb"/>
+<text x="148" y="124" class="f" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">＋ 新建对话</text>
+<text x="40" y="166" class="f m" font-size="11" font-weight="700">最近会话</text>
+
+<rect x="32" y="178" width="232" height="64" rx="10" fill="#edf2ff"/>
+<text x="48" y="202" class="f t" font-size="13" font-weight="700">VPN 证书过期</text>
+<text x="48" y="222" class="f m" font-size="11">10:42 · 已生成工单草稿</text>
+
+<text x="48" y="274" class="f t" font-size="13">软件安装错误码 1603</text>
+<text x="48" y="294" class="f m" font-size="11">昨天 16:20 · 已建单</text>
+
+<text x="48" y="346" class="f t" font-size="13">邮箱客户端无法同步</text>
+<text x="48" y="366" class="f m" font-size="11">11-10 09:05 · 已解决</text>
+
+<text x="48" y="418" class="f t" font-size="13">账号连续登录失败</text>
+<text x="48" y="438" class="f m" font-size="11">11-09 14:30 · 仅问答</text>
+
+<text x="48" y="490" class="f t" font-size="13">会议室无线网络不稳定</text>
+<text x="48" y="510" class="f m" font-size="11">11-08 10:15 · 已关闭</text>
+
+<path d="M40 552H256" class="dv"/>
+<text x="40" y="584" class="f m" font-size="11" font-weight="700">知识库状态</text>
+<rect x="40" y="596" width="216" height="96" rx="10" fill="#f8fafc" stroke="#eef1f6"/>
+<text x="54" y="624" class="f t" font-size="12">已启用 14 篇 · 处理中 2 篇</text>
+<text x="54" y="646" class="f m" font-size="11">上次索引成功 今天 09:31</text>
+<text x="54" y="672" class="f p" font-size="11" font-weight="700">管理文档 →</text>
+
+<rect x="40" y="770" width="216" height="94" rx="10" fill="#eaf8f0" stroke="#cfecdc"/>
+<circle cx="56" cy="792" r="4" fill="#22a06b"/>
+<text x="68" y="797" class="f" fill="#16835a" font-size="12" font-weight="700">系统运行正常</text>
+<text x="54" y="822" class="f" fill="#4c7a66" font-size="10">DeepSeek · Milvus · Ollama</text>
+<text x="54" y="842" class="f" fill="#4c7a66" font-size="10">PostgreSQL · 全部就绪</text>
+
+<!-- ============ 中间 对话区 ============ -->
+<rect x="286" y="84" width="724" height="796" rx="14" class="card"/>
+<text x="310" y="118" class="f t" font-size="15" font-weight="700">IT 服务助手</text>
+<circle cx="418" cy="113" r="4" fill="#22a06b"/>
+<text x="428" y="117" class="f m" font-size="11">在线 · 仅使用已启用知识作答</text>
+<path d="M286 132H1010" class="dv"/>
+
+<!-- 用户消息 -->
+<rect x="606" y="150" width="380" height="58" rx="13" fill="#edf2ff"/>
+<text x="626" y="176" class="f t" font-size="13">VPN 提示证书已过期，今天要做客户演示，</text>
+<text x="626" y="197" class="f t" font-size="13">我该怎么处理？</text>
+
+<!-- Agent 回复 -->
+<circle cx="334" cy="240" r="16" fill="#315efb"/>
+<path d="M327 240h14M334 233v14" stroke="#fff" stroke-width="2"/>
+<text x="360" y="236" class="f t" font-size="13" font-weight="700">DeskMate</text>
+<text x="440" y="236" class="f m" font-size="10">引用 1 条内部资料</text>
+<text x="360" y="262" class="f t" font-size="13">我查到 VPN 证书更新指引（v3 版）。先确认设备已接入公司网络，</text>
+<text x="360" y="286" class="f t" font-size="13">再到「设备管理」执行证书同步，完成后重新连接 VPN。</text>
+
+<rect x="360" y="302" width="626" height="86" rx="10" fill="#f8fafc" stroke="#e5eaf1"/>
+<text x="380" y="326" class="f t" font-size="11" font-weight="700">排查步骤</text>
+<circle cx="386" cy="350" r="9" fill="#e7edff"/>
+<text x="386" y="354" class="f p" font-size="9" text-anchor="middle">1</text>
+<text x="402" y="354" class="f t" font-size="12">连接公司 Wi-Fi 或有线网络，确认内网可达</text>
+<circle cx="386" cy="376" r="9" fill="#e7edff"/>
+<text x="386" y="380" class="f p" font-size="9" text-anchor="middle">2</text>
+<text x="402" y="380" class="f t" font-size="12">设备管理 → 同步工作证书 → 重连 VPN</text>
+
+<!-- 引用卡 -->
+<rect x="360" y="398" width="626" height="76" rx="10" fill="#f1fbf6" stroke="#cfecdc"/>
+<text x="380" y="420" class="f" fill="#16835a" font-size="11" font-weight="700">回答依据 · 《VPN 证书更新指引》 v3 · 第 2.1 节</text>
+<text x="380" y="441" class="f" fill="#4c7a66" font-size="10.5">相关度 0.87　·　片段 2 / 14　·　生效日 2026-09-18　·　已启用</text>
+<text x="380" y="462" class="f" fill="#16835a" font-size="10.5" font-weight="700">展开原文片段 ∨</text>
+<text x="966" y="462" class="f p" font-size="10.5" font-weight="700" text-anchor="end">仍未解决？转人工支持 ↗</text>
+
+<!-- 本次运行折叠条 -->
+<rect x="360" y="484" width="626" height="34" rx="8" fill="#fbfcfe" stroke="#e6eaf0"/>
+<text x="376" y="505" class="f m" font-size="10.5">▸ 本次运行　deepseek-chat · 2.4s · 检索命中 3 · 工具 1 次（get_my_tickets）· 成功</text>
+<text x="970" y="505" class="f p" font-size="10.5" text-anchor="end">详情</text>
+
+<!-- 工单草稿确认卡 -->
+<rect x="360" y="528" width="626" height="246" rx="12" fill="#fff" stroke="#dbe2ec"/>
+<text x="380" y="555" class="f t" font-size="12" font-weight="700">工单草稿　·　请确认后提交</text>
+<rect x="806" y="538" width="160" height="22" rx="11" fill="#f1f4f9"/>
+<text x="886" y="553" class="f m" font-size="10" text-anchor="middle">草稿状态 · 尚未创建</text>
+
+<text x="380" y="600" class="f m" font-size="10.5">标题</text>
+<text x="436" y="600" class="f t" font-size="12">VPN 证书过期，影响客户演示</text>
+<text x="672" y="600" class="f m" font-size="10.5">类别</text>
+<text x="736" y="600" class="f t" font-size="12">网络与 VPN</text>
+
+<text x="380" y="632" class="f m" font-size="10.5">优先级</text>
+<text x="436" y="632" class="f" fill="#a15d08" font-size="12" font-weight="700">高</text>
+<text x="672" y="632" class="f m" font-size="10.5">影响范围</text>
+<text x="736" y="632" class="f t" font-size="12">仅本人</text>
+
+<text x="380" y="664" class="f m" font-size="10.5">联系方式</text>
+<text x="440" y="664" class="f t" font-size="12">lin@example.com</text>
+<text x="672" y="664" class="f m" font-size="10.5">关联会话</text>
+<text x="736" y="664" class="f t" font-size="12">当前对话</text>
+
+<path d="M380 684H946" class="dv"/>
+<text x="380" y="706" class="f" fill="#16835a" font-size="10.5">✓ 字段校验通过 · 提交后由 IT 支持人员受理，可在「工单」中查看进度</text>
+
+<rect x="380" y="720" width="134" height="36" rx="9" fill="#315efb"/>
+<text x="447" y="743" class="f" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">确认提交工单</text>
+<rect x="526" y="720" width="100" height="36" rx="9" fill="#fff" stroke="#dbe2ec"/>
+<text x="576" y="743" class="f t" font-size="12" text-anchor="middle">继续编辑</text>
+<rect x="638" y="720" width="64" height="36" rx="9" fill="#fff" stroke="#dbe2ec"/>
+<text x="670" y="743" class="f m" font-size="12" text-anchor="middle">取消</text>
+<text x="946" y="743" class="f m" font-size="10" text-anchor="end">未确认前不会写入任何工单记录</text>
+
+<!-- 输入框 -->
+<rect x="310" y="800" width="676" height="56" rx="12" fill="#fff" stroke="#dbe2ec"/>
+<text x="332" y="833" class="f m" font-size="13">继续描述问题或补充错误信息…</text>
+<circle cx="954" cy="828" r="17" fill="#315efb"/>
+<path d="M948 828h12m-5-5 5 5-5 5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- ============ 右侧 栏 ============ -->
+<rect x="1024" y="84" width="392" height="230" rx="14" class="card"/>
+<text x="1048" y="118" class="f t" font-size="14" font-weight="700">我的工单进度</text>
+<text x="1392" y="118" class="f m" font-size="10" text-anchor="end">仅本人可见</text>
+<text x="1048" y="148" class="f t" font-size="12" font-weight="700">VPN 证书更新</text>
+<rect x="1300" y="132" width="76" height="24" rx="12" fill="#fff5e8"/>
+<text x="1338" y="149" class="f" fill="#a15d08" font-size="10" text-anchor="middle">处理中</text>
+<text x="1048" y="168" class="f m" font-size="10">IT-2026-0148 · 今天 10:42 提交</text>
+<path d="M1048 182H1392" class="dv"/>
+<circle cx="1054" cy="206" r="4" fill="#22a06b"/>
+<text x="1068" y="210" class="f t" font-size="11">已接单 · IT 支持正在核查设备证书状态</text>
+<text x="1048" y="234" class="f m" font-size="11">下一节点：处理中 → 等待员工确认</text>
+<text x="1048" y="262" class="f p" font-size="11" font-weight="700">查看工单详情 →</text>
+<text x="1392" y="262" class="f m" font-size="11" text-anchor="end">全部工单 →</text>
+
+<rect x="1024" y="330" width="392" height="240" rx="14" class="card"/>
+<text x="1048" y="364" class="f t" font-size="14" font-weight="700">常见 IT 服务</text>
+<text x="1048" y="388" class="f m" font-size="11">选择类别查看指引，或直接在左侧描述问题</text>
+<rect x="1040" y="404" width="176" height="56" rx="10" fill="#f8faff" stroke="#e5eafa"/>
+<text x="1056" y="428" class="f t" font-size="12" font-weight="700">网络与 VPN</text>
+<text x="1056" y="447" class="f m" font-size="10">连接 · 证书 · 远程访问</text>
+<rect x="1224" y="404" width="176" height="56" rx="10" fill="#fbf9ff" stroke="#ece7f7"/>
+<text x="1240" y="428" class="f t" font-size="12" font-weight="700">软件安装</text>
+<text x="1240" y="447" class="f m" font-size="10">申请 · 安装 · 报错排查</text>
+<rect x="1040" y="468" width="360" height="56" rx="10" fill="#f8fafc" stroke="#e5eaf1"/>
+<text x="1056" y="492" class="f t" font-size="12" font-weight="700">账号与权限申请</text>
+<text x="1056" y="511" class="f m" font-size="10">查看流程 · 准备申请信息 · 由 IT 审核开通</text>
+<text x="1048" y="548" class="f p" font-size="11" font-weight="700">查看全部服务目录 →</text>
+
+<rect x="1024" y="586" width="392" height="160" rx="14" class="card"/>
+<text x="1048" y="616" class="f t" font-size="14" font-weight="700">近期运行记录</text>
+<text x="1392" y="616" class="f p" font-size="10.5" text-anchor="end">全部 →</text>
+<circle cx="1054" cy="644" r="3.5" fill="#22a06b"/>
+<text x="1068" y="648" class="f t" font-size="10.5">10:42　deepseek-chat · 2.4s · 检索 3 · 工具 1</text>
+<circle cx="1054" cy="672" r="3.5" fill="#22a06b"/>
+<text x="1068" y="676" class="f t" font-size="10.5">10:39　deepseek-chat · 1.8s · 检索 2 · 工具 0</text>
+<circle cx="1054" cy="700" r="3.5" fill="#d59a42"/>
+<text x="1068" y="704" class="f t" font-size="10.5">10:12　工具超时已降级，已保留检索引用</text>
+
+<rect x="1024" y="762" width="392" height="118" rx="14" fill="#152238"/>
+<text x="1048" y="790" class="f" fill="#fff" font-size="13" font-weight="700">安全提醒</text>
+<text x="1048" y="814" class="f" fill="#d6deed" font-size="10.5">DeskMate 只提供操作指引和工单协助。</text>
+<text x="1048" y="833" class="f" fill="#d6deed" font-size="10.5">权限变更、设备擦除等操作需 IT 人员处理。</text>
+<text x="1048" y="854" class="f" fill="#a9b9ff" font-size="10.5">查看 IT 服务使用说明 ↗</text>
+</svg>

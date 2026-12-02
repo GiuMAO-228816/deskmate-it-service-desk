@@ -1,0 +1,75 @@
+name: deskmate
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: deskmate
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-deskmate_local_2026}
+      POSTGRES_DB: deskmate
+    ports: ['127.0.0.1:55441:5432']
+    volumes: ['deskmate_postgres:/var/lib/postgresql/data']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U deskmate -d deskmate']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  milvus:
+    image: milvusdb/milvus:v2.6.11
+    command: ['milvus', 'run', 'standalone']
+    security_opt: ['seccomp:unconfined']
+    environment:
+      ETCD_USE_EMBED: 'true'
+      ETCD_DATA_DIR: /var/lib/milvus/etcd
+      ETCD_CONFIG_PATH: /milvus/configs/embedEtcd.yaml
+      COMMON_STORAGETYPE: local
+      DEPLOY_MODE: STANDALONE
+    ports: ['127.0.0.1:19541:19530', '127.0.0.1:19121:9091']
+    volumes:
+      - deskmate_milvus:/var/lib/milvus
+    configs:
+      - source: embedded_etcd
+        target: /milvus/configs/embedEtcd.yaml
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:9091/healthz']
+      interval: 10s
+      timeout: 5s
+      start_period: 90s
+      retries: 30
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:0.13.5
+    ports: ['127.0.0.1:11441:11434']
+    volumes: ['deskmate_ollama:/root/.ollama']
+    healthcheck:
+      test: ['CMD', 'ollama', 'list']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+
+  embedding-init:
+    image: ollama/ollama:0.13.5
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ['/bin/sh', '-c']
+    command: ['ollama pull "$${EMBEDDING_MODEL:-bge-m3}"']
+    depends_on:
+      ollama: { condition: service_healthy }
+    restart: 'no'
+
+volumes:
+  deskmate_postgres:
+  deskmate_milvus:
+  deskmate_ollama:
+
+configs:
+  embedded_etcd:
+    content: |
+      listen-client-urls: http://0.0.0.0:2379
+      advertise-client-urls: http://0.0.0.0:2379
+      quota-backend-bytes: 4294967296
+      auto-compaction-mode: revision
+      auto-compaction-retention: '1000'

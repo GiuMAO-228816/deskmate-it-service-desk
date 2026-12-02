@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.next/
+out/
+*.log
+.env
+.env.local
+data/uploads/
+apps/api/data/uploads/
+data/knowledge/
+!data/knowledge/.gitkeep
+.DS_Store
+*.tsbuildinfo
+/output/
+/*.mp4
+.env.*
+!.env.example

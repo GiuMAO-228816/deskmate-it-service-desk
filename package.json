@@ -1,0 +1,26 @@
+{
+  "name": "deskmate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DeskMate 企业 IT 服务台 Agent：Next.js + NestJS + LangChain + MCP + Milvus + Ollama",
+  "packageManager": "pnpm@12.3.4",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @deskmate/api --filter @deskmate/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "setup": "node scripts/setup.mjs",
+    "infra:up": "docker compose -f infra/compose.yaml up -d --wait postgres milvus ollama",
+    "infra:embedding": "docker compose -f infra/compose.yaml run --rm embedding-init",
+    "db:generate": "pnpm --filter @deskmate/api db:generate",
+    "db:migrate": "pnpm --filter @deskmate/api db:migrate",
+    "db:seed": "pnpm --filter @deskmate/api db:seed",
+    "knowledge:index": "pnpm --filter @deskmate/api knowledge:index",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "3.9.6"
+  }
+}
